@@ -1,0 +1,15 @@
+.btn-stone {
+    background-color: #2c2c2c;
+    padding: 18px 45px;
+    color: #f8f7f2;
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.4s ease;
+    border: none;
+}
+
+.btn-stone:hover {
+    background-color: #8c7851;
+    color: white;
+}

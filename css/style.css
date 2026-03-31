@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400&display=swap');
+
+@import url("components/container.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f7f2;
+    color: #3d3d3d;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #3d3d3d;
+}
+
+a:hover {
+    color: #8c7851;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: 1px;
+    color: #2c2c2c;
+    margin-top: 80px;
+}
+
+.section-title {
+    text-align: center;
+}
